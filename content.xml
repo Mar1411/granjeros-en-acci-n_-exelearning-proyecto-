@@ -1,0 +1,1372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260503144539RAZGOB</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260503144539A42WCO</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>GRANJEROS EN ACCIÓN</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777811312531</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mopqybzk-9sbovjtsi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PORTADA GRANJEROS EN ACCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PORTADA GRANJEROS EN ACCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PORTADA GRANJEROS EN ACCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PORTADA GRANJEROS EN ACCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqybzk-9sbovjtsi</odePageId>
+      <odeBlockId>block-1777810048370-ousntzypo</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqybzk-9sbovjtsi</odePageId>
+          <odeBlockId>block-1777810048370-ousntzypo</odeBlockId>
+          <odeIdeviceId>idevice-1777810048367-3e4lg9jkd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/portada proyecto final.png" width="1250" height="833" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777810048367-3e4lg9jkd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/portada proyecto final.png\" width=\"1250\" height=\"833\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqybzq-6uwo1hu0o</odePageId>
+  <odeParentPageId>page-mopqybzk-9sbovjtsi</odeParentPageId>
+  <pageName>INDICE</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INDICE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INDICE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqybzq-6uwo1hu0o</odePageId>
+      <odeBlockId>block-1777811329224-vssq6yg1a</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqybzq-6uwo1hu0o</odePageId>
+          <odeBlockId>block-1777811329224-vssq6yg1a</odeBlockId>
+          <odeIdeviceId>idevice-1777811329222-ud2il2esu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/indice.png" width="1250" height="833" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777811329222-ud2il2esu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/indice.png\" width=\"1250\" height=\"833\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc00-d6wet7770</odePageId>
+  <odeParentPageId>page-mopqybzq-6uwo1hu0o</odeParentPageId>
+  <pageName>CONTEXTO : </pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTEXTO : </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTEXTO : </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc00-d6wet7770</odePageId>
+      <odeBlockId>block-1777567915675-17w95ftfs</odeBlockId>
+      <blockName>¿DE  DÓNDE PARTIMOS?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc00-d6wet7770</odePageId>
+          <odeBlockId>block-1777567915675-17w95ftfs</odeBlockId>
+          <odeIdeviceId>idevice-1777567915671-km9ty5vnu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Mi CEIP en el que se va basar mi SIAP GRANJEROS EN ACCIÓN está ubicado en un pueblo del interior de la provincia malagueña  y mi alumnado pertenece al ciclo de Educación Infantil en concreto al nivel de 4 años. </p>
+<p>MI SIAP, va a ser una experiencia sensorial , donde el campo cobra vida y los protagonistas que son mi grupo-clase son quienes lo van a trabajar . Es por tanto, que toda la situación de aprendizaje en torno a la granja, va a servir para tomar decisiones, gestionar recursos y demostrar que la agricultura es también trabajo en equipo: EL CAMPO NO ES RUTINA ES DESAFIO. EL CAMPO SE VA A LLENAR DE MANOS CURIOSAS: SEMBRAREMOS, REGAREMOS, CUIDAREMOS ANIMALES Y.... LA GRANJA SERÁ UN ESPACIO SENSORIAL FINAL, LLENO DE APRENDIZAJES, DONDE LOS NIÑOS Y LAS NIÑAS PODRÁN VER TODO LO QUE HAN DESCUBIERTO Y APRENDIDO.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/grupo-clase.png" width="1250" height="833" alt="" /><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777567915671-km9ty5vnu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Mi CEIP en el que se va basar mi SIAP GRANJEROS EN ACCIÓN está ubicado en un pueblo del interior de la provincia malagueña  y mi alumnado pertenece al ciclo de Educación Infantil en concreto al nivel de 4 años. </p>\n<p>MI SIAP, va a ser una experiencia sensorial , donde el campo cobra vida y los protagonistas que son mi grupo-clase son quienes lo van a trabajar . Es por tanto, que toda la situación de aprendizaje en torno a la granja, va a servir para tomar decisiones, gestionar recursos y demostrar que la agricultura es también trabajo en equipo: EL CAMPO NO ES RUTINA ES DESAFIO. EL CAMPO SE VA A LLENAR DE MANOS CURIOSAS: SEMBRAREMOS, REGAREMOS, CUIDAREMOS ANIMALES Y.... LA GRANJA SERÁ UN ESPACIO SENSORIAL FINAL, LLENO DE APRENDIZAJES, DONDE LOS NIÑOS Y LAS NIÑAS PODRÁN VER TODO LO QUE HAN DESCUBIERTO Y APRENDIDO.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/grupo-clase.png\" width=\"1250\" height=\"833\" alt=\"\" /><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc04-abesbv76x</odePageId>
+  <odeParentPageId>page-mopqybzq-6uwo1hu0o</odeParentPageId>
+  <pageName>1. DESCRIPCIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc04-abesbv76x</odePageId>
+      <odeBlockId>block-1777574278495-bvemooj2b</odeBlockId>
+      <blockName>CRONOGRAMA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mopqyc04-abesbv76x</odePageId>
+      <odeBlockId>block-1777811429770-frvtvy4zw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc04-abesbv76x</odePageId>
+          <odeBlockId>block-1777811429770-frvtvy4zw</odeBlockId>
+          <odeIdeviceId>idevice-1777811429769-5cnps4ovs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/cronograma (2).png" width="1250" height="833" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777811429769-5cnps4ovs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/cronograma (2).png\" width=\"1250\" height=\"833\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc0b-0kfo8n5dm</odePageId>
+  <odeParentPageId>page-mopqyc04-abesbv76x</odeParentPageId>
+  <pageName>2. PRIMEROS PASOS  SEGUROS EN LA GRANJA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. PRIMEROS PASOS  SEGUROS EN LA GRANJA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. PRIMEROS PASOS  SEGUROS EN LA GRANJA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. PRIMEROS PASOS  SEGUROS EN LA GRANJA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc0b-0kfo8n5dm</odePageId>
+      <odeBlockId>block-1777811472234-seeq2xzl3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0b-0kfo8n5dm</odePageId>
+          <odeBlockId>block-1777811472234-seeq2xzl3</odeBlockId>
+          <odeIdeviceId>idevice-1777811472232-wo8vlcft3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Seeguirdad digital e 2026-04-30 at 22.09.38.jpeg" width="640" height="1600" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777811472232-wo8vlcft3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Seeguirdad digital e 2026-04-30 at 22.09.38.jpeg\" width=\"640\" height=\"1600\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc0e-sogkywtxh</odePageId>
+  <odeParentPageId>page-mopqyc0b-0kfo8n5dm</odeParentPageId>
+  <pageName>3. CURACIÓN DE CONTENIDOS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc0e-sogkywtxh</odePageId>
+      <odeBlockId>block-1777634489004-b7b1v2tra</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0e-sogkywtxh</odePageId>
+          <odeBlockId>block-1777634489004-b7b1v2tra</odeBlockId>
+          <odeIdeviceId>idevice-1777634489001-sf8i1kb8p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p></p>
+<div style="font-family: Arial, sans-serif; background-color: #f4fff1; padding: 15px; border-radius: 10px;">
+<h2 style="text-align: center; color: #2e7d32;">🚜🌾 GRANJEROS EN ACCIÓN</h2>
+<h3 style="text-align: center; color: #558b2f;">Curación de contenidos digitales – Educación Infantil</h3>
+<table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+<tbody>
+<tr style="background-color: #a5d6a7; color: #1b5e20;">
+<th style="padding: 10px; border: 1px solid #2e7d32;">🐄 Recurso</th>
+<th style="padding: 10px; border: 1px solid #2e7d32;">🌻 Tipo</th>
+<th style="padding: 10px; border: 1px solid #2e7d32;">🐓 Contenido</th>
+<th style="padding: 10px; border: 1px solid #2e7d32;">🚜 Uso en el aula</th>
+</tr>
+<tr style="background-color: #e8f5e9;">
+<td style="padding: 10px; border: 1px solid #2e7d32;">📱 Padlet</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">Repositorio interactivo</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">🐄🐖🐑 Animales de la granja, vídeos e imágenes</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">🌾 Motivación inicial y rincones de aprendizaje</td>
+</tr>
+<tr style="background-color: #f1f8e9;">
+<td style="padding: 10px; border: 1px solid #2e7d32;">🌽 Twinkl</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">Plataforma educativa</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">📄✏️ Fichas, secuencias y actividades</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">🧠 Asamblea TIC: matemáticas y lectoescritura</td>
+</tr>
+<tr style="background-color: #e8f5e9;">
+<td style="padding: 10px; border: 1px solid #2e7d32;">🐣 Educaplanet</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">Aplicación educativa</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">🔤 Abecedario y juegos interactivos</td>
+<td style="padding: 10px; border: 1px solid #2e7d32;">💻 Pizarra digital y aprendizaje del lenguaje</td>
+</tr>
+</tbody>
+</table>
+<br />
+<div style="text-align: center; color: #33691e; font-style: italic;">🌾 “Aprender en la granja es descubrir el mundo jugando” 🐓</div>
+</div>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777634489001-sf8i1kb8p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p></p>\n<div style=\"font-family: Arial, sans-serif; background-color: #f4fff1; padding: 15px; border-radius: 10px;\">\n<h2 style=\"text-align: center; color: #2e7d32;\">🚜🌾 GRANJEROS EN ACCIÓN</h2>\n<h3 style=\"text-align: center; color: #558b2f;\">Curación de contenidos digitales – Educación Infantil</h3>\n<table style=\"width: 100%; border-collapse: collapse; margin-top: 15px;\">\n<tbody>\n<tr style=\"background-color: #a5d6a7; color: #1b5e20;\">\n<th style=\"padding: 10px; border: 1px solid #2e7d32;\">🐄 Recurso</th>\n<th style=\"padding: 10px; border: 1px solid #2e7d32;\">🌻 Tipo</th>\n<th style=\"padding: 10px; border: 1px solid #2e7d32;\">🐓 Contenido</th>\n<th style=\"padding: 10px; border: 1px solid #2e7d32;\">🚜 Uso en el aula</th>\n</tr>\n<tr style=\"background-color: #e8f5e9;\">\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">📱 Padlet</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">Repositorio interactivo</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">🐄🐖🐑 Animales de la granja, vídeos e imágenes</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">🌾 Motivación inicial y rincones de aprendizaje</td>\n</tr>\n<tr style=\"background-color: #f1f8e9;\">\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">🌽 Twinkl</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">Plataforma educativa</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">📄✏️ Fichas, secuencias y actividades</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">🧠 Asamblea TIC: matemáticas y lectoescritura</td>\n</tr>\n<tr style=\"background-color: #e8f5e9;\">\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">🐣 Educaplanet</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">Aplicación educativa</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">🔤 Abecedario y juegos interactivos</td>\n<td style=\"padding: 10px; border: 1px solid #2e7d32;\">💻 Pizarra digital y aprendizaje del lenguaje</td>\n</tr>\n</tbody>\n</table>\n<br />\n<div style=\"text-align: center; color: #33691e; font-style: italic;\">🌾 “Aprender en la granja es descubrir el mundo jugando” 🐓</div>\n</div>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc0g-va6k8rfrz</odePageId>
+  <odeParentPageId>page-mopqyc0e-sogkywtxh</odeParentPageId>
+  <pageName>4. SECUENCIACIÓN DE CONTENIDOS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. SECUENCIACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. SECUENCIACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. SECUENCIACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc0g-va6k8rfrz</odePageId>
+      <odeBlockId>block-1777714743376-dofii4aah</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0g-va6k8rfrz</odePageId>
+          <odeBlockId>block-1777714743376-dofii4aah</odeBlockId>
+          <odeIdeviceId>idevice-1777714743371-7rqyvvyhx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" cellpadding="10" cellspacing="0" style="width: 100%; font-family: Arial; font-size: 14px; border-collapse: collapse;">
+<thead>
+<tr style="background-color: #f7d774;">
+<th>Sección</th>
+<th>Imagen</th>
+<th>Contenido</th>
+<th>Audio del cuento</th>
+<th>Lectoescritura</th>
+<th>Matemáticas</th>
+</tr>
+</thead>
+<tbody><!-- POLLO PEPE -->
+<tr style="background-color: #fff8e1;">
+<td><b>🐥 Pollo Pepe</b></td>
+<td><img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Chick.jpg" width="90" /></td>
+<td>El Pollo Pepe vive en una granja. Es pequeño y curioso.</td>
+<td><audio controls="controls" data-mce-fragment="1">
+          <source src="audio/pollo_pepe.mp3" type="audio/mpeg" />
+        </audio></td>
+<td>¿Dónde vive? ¿De qué color es?</td>
+<td>Conteo: 2 patas</td>
+</tr>
+<!-- VACA -->
+<tr style="background-color: #e3f2fd;">
+<td><b>🐄 Vaca que puso un huevo</b></td>
+<td><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Guernsey_cow.jpg" width="90" /></td>
+<td>Una vaca puso un huevo y todos se sorprendieron.</td>
+<td><audio controls="controls" data-mce-fragment="1">
+          <source src="audio/vaca_huevo.mp3" type="audio/mpeg" />
+        </audio></td>
+<td>¿Qué hizo la vaca?</td>
+<td>Grande / pequeño</td>
+</tr>
+<!-- OVEJAS -->
+<tr style="background-color: #e8f5e9;">
+<td><b>🐑 Cinco ovejitas</b></td>
+<td><img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Sheep.jpg" width="90" /></td>
+<td>Cinco ovejitas viven juntas en la granja.</td>
+<td><audio controls="controls" data-mce-fragment="1">
+          <source src="audio/cinco_ovejitas.mp3" type="audio/mpeg" />
+        </audio></td>
+<td>Completa: Hay __ ovejitas</td>
+<td>Conteo 1–5</td>
+</tr>
+<!-- GRANJERO -->
+<tr style="background-color: #fce4ec;">
+<td><b>🚜 Granjero</b></td>
+<td><img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Farmer.jpg" width="90" /></td>
+<td>El granjero cuida todos los animales.</td>
+<td><audio controls="controls" data-mce-fragment="1">
+          <source src="audio/granjero.mp3" type="audio/mpeg" />
+        </audio></td>
+<td>¿Qué hace el granjero?</td>
+<td>Reparto sencillo</td>
+</tr>
+<!-- ANIMALES -->
+<tr style="background-color: #ede7f6;">
+<td><b>🐓🐖🐄 Animales</b></td>
+<td><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Chicken_cluck.jpg" width="70" /> <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Pig_Farm.jpg" width="70" /> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Guernsey_cow.jpg" width="70" /></td>
+<td>Gallina, cerdo, vaca y oveja.</td>
+<td><audio controls="controls" data-mce-fragment="1">
+          <source src="audio/animales_granja.mp3" type="audio/mpeg" />
+        </audio></td>
+<td>Sonidos de animales</td>
+<td>Clasificación</td>
+</tr>
+<!-- PRODUCTOS -->
+<tr style="background-color: #e0f7fa;">
+<td><b>🥚 Productos</b></td>
+<td><img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Milk_glass.jpg" width="70" /> <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Egg.jpg" width="70" /> <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Wool.jpg" width="70" /></td>
+<td>Leche, huevos y lana.</td>
+<td><audio controls="controls" data-mce-fragment="1">
+          <source src="audio/productos.mp3" type="audio/mpeg" />
+        </audio></td>
+<td>Une animal con producto</td>
+<td>Series</td>
+</tr>
+<!-- CIERRE -->
+<tr style="background-color: #fff3e0;">
+<td><b>🌱 Cierre</b></td>
+<td><img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Farm_scene.jpg" width="90" /></td>
+<td>Hemos aprendido mucho en la granja.</td>
+<td><audio controls="controls" data-mce-fragment="1">
+          <source src="audio/cierre.mp3" type="audio/mpeg" />
+        </audio></td>
+<td>¿Qué animal te gustó más?</td>
+<td>Reflexión final</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777714743371-7rqyvvyhx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" cellpadding=\"10\" cellspacing=\"0\" style=\"width: 100%; font-family: Arial; font-size: 14px; border-collapse: collapse;\">\n<thead>\n<tr style=\"background-color: #f7d774;\">\n<th>Sección</th>\n<th>Imagen</th>\n<th>Contenido</th>\n<th>Audio del cuento</th>\n<th>Lectoescritura</th>\n<th>Matemáticas</th>\n</tr>\n</thead>\n<tbody><!-- POLLO PEPE -->\n<tr style=\"background-color: #fff8e1;\">\n<td><b>🐥 Pollo Pepe</b></td>\n<td><img src=\"https://upload.wikimedia.org/wikipedia/commons/5/5b/Chick.jpg\" width=\"90\" /></td>\n<td>El Pollo Pepe vive en una granja. Es pequeño y curioso.</td>\n<td><audio controls=\"controls\" data-mce-fragment=\"1\">\n          <source src=\"audio/pollo_pepe.mp3\" type=\"audio/mpeg\" />\n        </audio></td>\n<td>¿Dónde vive? ¿De qué color es?</td>\n<td>Conteo: 2 patas</td>\n</tr>\n<!-- VACA -->\n<tr style=\"background-color: #e3f2fd;\">\n<td><b>🐄 Vaca que puso un huevo</b></td>\n<td><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/21/Guernsey_cow.jpg\" width=\"90\" /></td>\n<td>Una vaca puso un huevo y todos se sorprendieron.</td>\n<td><audio controls=\"controls\" data-mce-fragment=\"1\">\n          <source src=\"audio/vaca_huevo.mp3\" type=\"audio/mpeg\" />\n        </audio></td>\n<td>¿Qué hizo la vaca?</td>\n<td>Grande / pequeño</td>\n</tr>\n<!-- OVEJAS -->\n<tr style=\"background-color: #e8f5e9;\">\n<td><b>🐑 Cinco ovejitas</b></td>\n<td><img src=\"https://upload.wikimedia.org/wikipedia/commons/3/3d/Sheep.jpg\" width=\"90\" /></td>\n<td>Cinco ovejitas viven juntas en la granja.</td>\n<td><audio controls=\"controls\" data-mce-fragment=\"1\">\n          <source src=\"audio/cinco_ovejitas.mp3\" type=\"audio/mpeg\" />\n        </audio></td>\n<td>Completa: Hay __ ovejitas</td>\n<td>Conteo 1–5</td>\n</tr>\n<!-- GRANJERO -->\n<tr style=\"background-color: #fce4ec;\">\n<td><b>🚜 Granjero</b></td>\n<td><img src=\"https://upload.wikimedia.org/wikipedia/commons/4/4e/Farmer.jpg\" width=\"90\" /></td>\n<td>El granjero cuida todos los animales.</td>\n<td><audio controls=\"controls\" data-mce-fragment=\"1\">\n          <source src=\"audio/granjero.mp3\" type=\"audio/mpeg\" />\n        </audio></td>\n<td>¿Qué hace el granjero?</td>\n<td>Reparto sencillo</td>\n</tr>\n<!-- ANIMALES -->\n<tr style=\"background-color: #ede7f6;\">\n<td><b>🐓🐖🐄 Animales</b></td>\n<td><img src=\"https://upload.wikimedia.org/wikipedia/commons/5/51/Chicken_cluck.jpg\" width=\"70\" /> <img src=\"https://upload.wikimedia.org/wikipedia/commons/8/8b/Pig_Farm.jpg\" width=\"70\" /> <img src=\"https://upload.wikimedia.org/wikipedia/commons/2/21/Guernsey_cow.jpg\" width=\"70\" /></td>\n<td>Gallina, cerdo, vaca y oveja.</td>\n<td><audio controls=\"controls\" data-mce-fragment=\"1\">\n          <source src=\"audio/animales_granja.mp3\" type=\"audio/mpeg\" />\n        </audio></td>\n<td>Sonidos de animales</td>\n<td>Clasificación</td>\n</tr>\n<!-- PRODUCTOS -->\n<tr style=\"background-color: #e0f7fa;\">\n<td><b>🥚 Productos</b></td>\n<td><img src=\"https://upload.wikimedia.org/wikipedia/commons/7/70/Milk_glass.jpg\" width=\"70\" /> <img src=\"https://upload.wikimedia.org/wikipedia/commons/7/7b/Egg.jpg\" width=\"70\" /> <img src=\"https://upload.wikimedia.org/wikipedia/commons/3/3c/Wool.jpg\" width=\"70\" /></td>\n<td>Leche, huevos y lana.</td>\n<td><audio controls=\"controls\" data-mce-fragment=\"1\">\n          <source src=\"audio/productos.mp3\" type=\"audio/mpeg\" />\n        </audio></td>\n<td>Une animal con producto</td>\n<td>Series</td>\n</tr>\n<!-- CIERRE -->\n<tr style=\"background-color: #fff3e0;\">\n<td><b>🌱 Cierre</b></td>\n<td><img src=\"https://upload.wikimedia.org/wikipedia/commons/3/3f/Farm_scene.jpg\" width=\"90\" /></td>\n<td>Hemos aprendido mucho en la granja.</td>\n<td><audio controls=\"controls\" data-mce-fragment=\"1\">\n          <source src=\"audio/cierre.mp3\" type=\"audio/mpeg\" />\n        </audio></td>\n<td>¿Qué animal te gustó más?</td>\n<td>Reflexión final</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc0j-kmfwqy7gx</odePageId>
+  <odeParentPageId>page-mopqyc0g-va6k8rfrz</odeParentPageId>
+  <pageName>5.  CRITERIOS ASOCIADOS A LOS CONTENIDOS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5.  CRITERIOS ASOCIADOS A LOS CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5.  CRITERIOS ASOCIADOS A LOS CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5.  CRITERIOS ASOCIADOS A LOS CONTENIDOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc0j-kmfwqy7gx</odePageId>
+      <odeBlockId>block-1777730086976-6i9uxk0b4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0j-kmfwqy7gx</odePageId>
+          <odeBlockId>block-1777730086976-6i9uxk0b4</odeBlockId>
+          <odeIdeviceId>idevice-1777730086973-gmcl5f23a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <style>
+  table.rubrica {
+    border-collapse: collapse;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+  }
+
+  table.rubrica th {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+  }
+
+  table.rubrica td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+  }
+
+  /* Colores tipo semáforo */
+  .inicio {
+    background-color: #ffcccc; /* rojo suave */
+  }
+
+  .proceso {
+    background-color: #ffe5b4; /* naranja suave */
+  }
+
+  .bien {
+    background-color: #d9f7d9; /* verde suave */
+  }
+
+  .muybien {
+    background-color: #cce5ff; /* azul suave */
+  }
+
+  tr:hover td {
+    opacity: 0.9;
+  }
+</style>
+<table class="rubrica">
+<tbody>
+<tr>
+<th>AREA</th>
+<th>CRITERIO</th>
+<th>🔴 INICIO</th>
+<th>🟠 PROCESO</th>
+<th>🟢 BIEN</th>
+<th>🔵 MUY BIEN</th>
+</tr>
+<tr>
+<td>📖👂 Cuentos</td>
+<td>Escucha cuentos</td>
+<td class="inicio">❌ No escucha</td>
+<td class="proceso">👂 A veces</td>
+<td class="bien">😊 Escucha bien</td>
+<td class="muybien">😍 Disfruta mucho</td>
+</tr>
+<tr>
+<td>🐄🧠 Palabras</td>
+<td>Vocabulario granja</td>
+<td class="inicio">❌ No reconoce</td>
+<td class="proceso">🐔 Algunos</td>
+<td class="bien">🐑 Muchos</td>
+<td class="muybien">🗣️ Habla mucho</td>
+</tr>
+<tr>
+<td>🗣️💬 Hablar</td>
+<td>Expresión oral</td>
+<td class="inicio">😶 No habla</td>
+<td class="proceso">🙂 Poco</td>
+<td class="bien">😊 Bien</td>
+<td class="muybien">😁 Muy bien</td>
+</tr>
+<tr>
+<td>🧩🔗 Unir</td>
+<td>Relaciona cosas</td>
+<td class="inicio">❌ No une</td>
+<td class="proceso">🤔 Con ayuda</td>
+<td class="bien">👍 Bien</td>
+<td class="muybien">🌟 Muy bien</td>
+</tr>
+<tr>
+<td>🔤✏️ Letras</td>
+<td>Lee y escribe</td>
+<td class="inicio">❌ No reconoce</td>
+<td class="proceso">🔤 Algunas</td>
+<td class="bien">✏️ Escribe</td>
+<td class="muybien">📝 Solo/a</td>
+</tr>
+<tr>
+<td>🐄🥛 Productos</td>
+<td>De dónde vienen</td>
+<td class="inicio">❌ No sabe</td>
+<td class="proceso">🤔 Con ayuda</td>
+<td class="bien">👍 Bien</td>
+<td class="muybien">🌟 Explica</td>
+</tr>
+<tr>
+<td>🔄🐣 Orden</td>
+<td>Secuencias</td>
+<td class="inicio">❌ No ordena</td>
+<td class="proceso">🤔 Con ayuda</td>
+<td class="bien">👍 Bien</td>
+<td class="muybien">🚀 Muy bien</td>
+</tr>
+<tr>
+<td>➕🐥 Números</td>
+<td>Suma y cuenta</td>
+<td class="inicio">❌ No sabe</td>
+<td class="proceso">🤔 Con ayuda</td>
+<td class="bien">👍 Bien</td>
+<td class="muybien">🌟 Muy bien</td>
+</tr>
+<tr>
+<td>🔢🍎 Cantidad</td>
+<td>Número-cantidad</td>
+<td class="inicio">❌ No une</td>
+<td class="proceso">🤔 Con ayuda</td>
+<td class="bien">👍 Bien</td>
+<td class="muybien">🎯 Perfecto</td>
+</tr>
+<tr>
+<td>💻🎮 Ordenador</td>
+<td>Uso TIC</td>
+<td class="inicio">❌ No usa</td>
+<td class="proceso">🤔 Con ayuda</td>
+<td class="bien">👍 Bien</td>
+<td class="muybien">🚀 Solo/a</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777730086973-gmcl5f23a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<style>\n  table.rubrica {\n    border-collapse: collapse;\n    width: 100%;\n    font-family: Arial, sans-serif;\n    font-size: 14px;\n  }\n\n  table.rubrica th {\n    background-color: #333;\n    color: white;\n    padding: 10px;\n    text-align: center;\n  }\n\n  table.rubrica td {\n    border: 1px solid #ddd;\n    padding: 8px;\n    text-align: center;\n  }\n\n  /* Colores tipo semáforo */\n  .inicio {\n    background-color: #ffcccc; /* rojo suave */\n  }\n\n  .proceso {\n    background-color: #ffe5b4; /* naranja suave */\n  }\n\n  .bien {\n    background-color: #d9f7d9; /* verde suave */\n  }\n\n  .muybien {\n    background-color: #cce5ff; /* azul suave */\n  }\n\n  tr:hover td {\n    opacity: 0.9;\n  }\n</style>\n<table class=\"rubrica\">\n<tbody>\n<tr>\n<th>AREA</th>\n<th>CRITERIO</th>\n<th>🔴 INICIO</th>\n<th>🟠 PROCESO</th>\n<th>🟢 BIEN</th>\n<th>🔵 MUY BIEN</th>\n</tr>\n<tr>\n<td>📖👂 Cuentos</td>\n<td>Escucha cuentos</td>\n<td class=\"inicio\">❌ No escucha</td>\n<td class=\"proceso\">👂 A veces</td>\n<td class=\"bien\">😊 Escucha bien</td>\n<td class=\"muybien\">😍 Disfruta mucho</td>\n</tr>\n<tr>\n<td>🐄🧠 Palabras</td>\n<td>Vocabulario granja</td>\n<td class=\"inicio\">❌ No reconoce</td>\n<td class=\"proceso\">🐔 Algunos</td>\n<td class=\"bien\">🐑 Muchos</td>\n<td class=\"muybien\">🗣️ Habla mucho</td>\n</tr>\n<tr>\n<td>🗣️💬 Hablar</td>\n<td>Expresión oral</td>\n<td class=\"inicio\">😶 No habla</td>\n<td class=\"proceso\">🙂 Poco</td>\n<td class=\"bien\">😊 Bien</td>\n<td class=\"muybien\">😁 Muy bien</td>\n</tr>\n<tr>\n<td>🧩🔗 Unir</td>\n<td>Relaciona cosas</td>\n<td class=\"inicio\">❌ No une</td>\n<td class=\"proceso\">🤔 Con ayuda</td>\n<td class=\"bien\">👍 Bien</td>\n<td class=\"muybien\">🌟 Muy bien</td>\n</tr>\n<tr>\n<td>🔤✏️ Letras</td>\n<td>Lee y escribe</td>\n<td class=\"inicio\">❌ No reconoce</td>\n<td class=\"proceso\">🔤 Algunas</td>\n<td class=\"bien\">✏️ Escribe</td>\n<td class=\"muybien\">📝 Solo/a</td>\n</tr>\n<tr>\n<td>🐄🥛 Productos</td>\n<td>De dónde vienen</td>\n<td class=\"inicio\">❌ No sabe</td>\n<td class=\"proceso\">🤔 Con ayuda</td>\n<td class=\"bien\">👍 Bien</td>\n<td class=\"muybien\">🌟 Explica</td>\n</tr>\n<tr>\n<td>🔄🐣 Orden</td>\n<td>Secuencias</td>\n<td class=\"inicio\">❌ No ordena</td>\n<td class=\"proceso\">🤔 Con ayuda</td>\n<td class=\"bien\">👍 Bien</td>\n<td class=\"muybien\">🚀 Muy bien</td>\n</tr>\n<tr>\n<td>➕🐥 Números</td>\n<td>Suma y cuenta</td>\n<td class=\"inicio\">❌ No sabe</td>\n<td class=\"proceso\">🤔 Con ayuda</td>\n<td class=\"bien\">👍 Bien</td>\n<td class=\"muybien\">🌟 Muy bien</td>\n</tr>\n<tr>\n<td>🔢🍎 Cantidad</td>\n<td>Número-cantidad</td>\n<td class=\"inicio\">❌ No une</td>\n<td class=\"proceso\">🤔 Con ayuda</td>\n<td class=\"bien\">👍 Bien</td>\n<td class=\"muybien\">🎯 Perfecto</td>\n</tr>\n<tr>\n<td>💻🎮 Ordenador</td>\n<td>Uso TIC</td>\n<td class=\"inicio\">❌ No usa</td>\n<td class=\"proceso\">🤔 Con ayuda</td>\n<td class=\"bien\">👍 Bien</td>\n<td class=\"muybien\">🚀 Solo/a</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc0k-9hu8yrl0t</odePageId>
+  <odeParentPageId>page-mopqyc0b-0kfo8n5dm</odeParentPageId>
+  <pageName>6. LÍNEA TEMPORAL</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc0k-9hu8yrl0t</odePageId>
+      <odeBlockId>block-1777811528920-80y23ovgw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0k-9hu8yrl0t</odePageId>
+          <odeBlockId>block-1777811528920-80y23ovgw</odeBlockId>
+          <odeIdeviceId>idevice-1777811528919-haepdqc3f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Línea Temporal at 12.32.03.jpeg" width="1250" height="884" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777811528919-haepdqc3f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Línea Temporal at 12.32.03.jpeg\" width=\"1250\" height=\"884\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mopqyc0t-83qie90di</odePageId>
+  <odeParentPageId>page-mopqybzq-6uwo1hu0o</odeParentPageId>
+  <pageName>7. EVALUACIÓN DEL APRENDIZAJE MEDIANTE CANVA</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. EVALUACIÓN DEL APRENDIZAJE MEDIANTE CANVA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. EVALUACIÓN DEL APRENDIZAJE MEDIANTE CANVA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. EVALUACIÓN DEL APRENDIZAJE MEDIANTE CANVA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mopqyc0t-83qie90di</odePageId>
+      <odeBlockId>block-1777583039410-zn280va3v</odeBlockId>
+      <blockName>¿QUÉ HEMOS APRENDIDO?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0t-83qie90di</odePageId>
+          <odeBlockId>block-1777583039410-zn280va3v</odeBlockId>
+          <odeIdeviceId>idevice-1777583039406-sq395jqde</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En la presente Situación de Aprendizaje “Granjeros en acción”, se utilizará la herramienta digital Canva como recurso para la elaboración de materiales visuales relacionados con los contenidos trabajados. En concreto, el alumnado participará en la creación de cartelería sobre la granja y murales digitales que recojan los aprendizajes adquiridos a lo largo de la propuesta: el ciclo de los alimentos, los animales y el entorno rural. </p>
+<p>El uso de Canva permite representar estos aprendizajes de manera visual, motivadora y adaptada a la etapa de Educación Infantil, favoreciendo la comprensión a través de imágenes, pictogramas y elementos gráficos sencillos. Asimismo, contribuye al desarrollo inicial de la competencia digital mediante una aproximación guiada y mediada por el docente.</p>
+<p>A continuación vamos a resaltar de forma visual los dos instrumentos de evaluación complementarios que voy a utilizar para evaluar la SIAP. </p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777583039406-sq395jqde","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En la presente Situación de Aprendizaje “Granjeros en acción”, se utilizará la herramienta digital Canva como recurso para la elaboración de materiales visuales relacionados con los contenidos trabajados. En concreto, el alumnado participará en la creación de cartelería sobre la granja y murales digitales que recojan los aprendizajes adquiridos a lo largo de la propuesta: el ciclo de los alimentos, los animales y el entorno rural. </p>\n<p>El uso de Canva permite representar estos aprendizajes de manera visual, motivadora y adaptada a la etapa de Educación Infantil, favoreciendo la comprensión a través de imágenes, pictogramas y elementos gráficos sencillos. Asimismo, contribuye al desarrollo inicial de la competencia digital mediante una aproximación guiada y mediada por el docente.</p>\n<p>A continuación vamos a resaltar de forma visual los dos instrumentos de evaluación complementarios que voy a utilizar para evaluar la SIAP. </p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mopqyc0t-83qie90di</odePageId>
+      <odeBlockId>block-1777796366691-5x3pe4h2o</odeBlockId>
+      <blockName>ESQUEMA VISUAL DE LA EVALUACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0t-83qie90di</odePageId>
+          <odeBlockId>block-1777796366691-5x3pe4h2o</odeBlockId>
+          <odeIdeviceId>idevice-1777796366686-gcknqkcxq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/5440fc56-2838-5a46-f273-287adfddaaf6.png" width="1440" height="960" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777796366686-gcknqkcxq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/5440fc56-2838-5a46-f273-287adfddaaf6.png\" width=\"1440\" height=\"960\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mopqyc0t-83qie90di</odePageId>
+      <odeBlockId>block-1777811587635-5bijopky0</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mopqyc0t-83qie90di</odePageId>
+          <odeBlockId>block-1777811587635-5bijopky0</odeBlockId>
+          <odeIdeviceId>idevice-1777811587633-eppn6qkk1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/imagen evaluacion .png" width="1250" height="833" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777811587633-eppn6qkk1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/imagen evaluacion .png\" width=\"1250\" height=\"833\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
